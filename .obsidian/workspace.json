@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Templates/Template Lesson.md",
+                "file": "Templates/کتاب.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Template Lesson"
+              "title": "کتاب"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Welcome.md",
+                "file": "Templates/کتاب.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Welcome"
+              "title": "Backlinks for کتاب"
             }
           },
           {
@@ -169,8 +169,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -188,11 +187,16 @@
   "active": "e0debe631339daeb",
   "lastOpenFiles": [
     "Untitled.md",
+    "Templates/کتاب.md",
+    "Templates/بحث.md",
+    "Osul/U1-1404-09-05.md",
+    "Osul/U1-1404-07-01.md",
+    "Templates/جلسه.md",
+    "Templates/template_lesson.md.md",
     "Hekmat",
     "Fegh",
     "Osul",
     "Templates/Template Topic.md",
-    "Templates/Template Lesson.md",
     "طهارت.md",
     "الفاظ.md",
     "Welcome.md",
